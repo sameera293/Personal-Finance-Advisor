@@ -1,0 +1,67 @@
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+credentials.*
+secrets.*
+*_credentials.json
+*_secrets.json
+client_secret*.json
+token.json
+*_token.json
+service-account*.json
+*-service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python environments, bytecode, and test/tool caches
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+htmlcov/
+.coverage
+coverage.xml
+
+# IDE and editor state
+.idea/
+.vscode/
+*.suo
+*.user
+*.swp
+*~
+
+# Logs and local evaluation output
+*.log
+.langsmith/
+data/generated/
+
+# Common local financial exports or personal datasets
+transactions*.csv
+transaction*.csv
+transactions*.xlsx
+transaction*.xlsx
+transactions*.json
+transaction*.json
+bank_statement*.csv
+bank_statement*.pdf
+bank_statement*.xlsx
+account_statement*.csv
+account_statement*.pdf
+account_statement*.xlsx
+financial_data*
+personal_finance_data*
+transaction_exports/
+financial_exports/
+personal_data/
+private_data/
+data/personal/
+data/private/
